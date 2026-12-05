@@ -2,57 +2,140 @@
 <html lang="es-CL">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Juan Francisco Herrera · Datos, BI y software</title>
-<meta name="description" content="Ingeniero informático de Curicó. Ingeniería de datos, Power BI, automatización y software a medida para empresas y pymes.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e18">
+<title>Juan Francisco Herrera | Data Engineering, BI y software</title>
+<meta name="description" content="Portafolio de Juan Francisco Herrera: ingeniería de datos, Power BI, automatización y desarrollo de software. Explora una demo interactiva de SQL.">
 <link rel="canonical" href="https://jfranciscoh.github.io/">
 <link rel="icon" href="assets/images/hr-logo-128x128.png">
-<meta name="theme-color" content="#f4f2e9">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Juan Francisco Herrera · Datos, BI y software">
-<meta property="og:description" content="Datos confiables, reportes claros y sistemas para el trabajo diario. Desde Curicó, Chile.">
+<meta property="og:title" content="Juan Francisco Herrera | Data Engineering, BI y software">
+<meta property="og:description" content="Del pipeline al dashboard: casos de ingeniería de datos, automatización y software.">
 <meta property="og:url" content="https://jfranciscoh.github.io/">
 <meta property="og:image" content="https://jfranciscoh.github.io/assets/juan-francisco-herrera-retrato.webp">
-<meta property="og:image:alt" content="Juan Francisco Herrera">
 <style>
-:root{color-scheme:light;--paper:#f4f2e9;--white:#fffefa;--ink:#18241e;--muted:#45554b;--green:#244534;--accent:#d8ebad;--rule:#d9ddce;--shell:min(1130px,calc(100% - 3rem));--serif:Georgia,'Times New Roman',serif}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,'Segoe UI',sans-serif}a{color:inherit}img{max-width:100%;display:block}p{margin:0}h1,h2,h3{margin:0;line-height:1.09}a:focus-visible{outline:3px solid #9a4e25;outline-offset:4px}.wrap{width:var(--shell);margin-inline:auto}.skip{position:absolute;top:-6rem;left:1rem;background:var(--white);padding:.5rem 1rem;z-index:5}.skip:focus{top:1rem}
-header{border-bottom:1px solid var(--rule)}.bar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:.7rem}.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;font-weight:750;letter-spacing:-.02em}.mark{display:grid;place-items:center;width:2.18rem;height:2.18rem;border-radius:50%;background:var(--green);color:var(--white);font:.7rem/1 system-ui;letter-spacing:.05em}.nav{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem clamp(.6rem,2.2vw,1.5rem);font-size:.88rem;font-weight:650}.nav a{color:var(--muted);text-decoration:none}.nav a:hover,.links a:hover{text-decoration:underline;text-underline-offset:.2em}
-.hero{display:grid;grid-template-columns:1.17fr 1fr;align-items:center;gap:clamp(1.5rem,5vw,5.25rem);padding-block:clamp(2.6rem,7vw,6rem) clamp(2.7rem,6vw,5rem)}.eyebrow{margin-bottom:1rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:.72rem;color:var(--green)}.eyebrow.dot{display:flex;align-items:center;gap:.5rem}.dot:before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:#71944e}.hero h1{font:400 clamp(2.6rem,6vw,5.25rem)/.99 var(--serif);letter-spacing:-.058em;max-width:12ch;text-wrap:balance}.role{font-weight:700;color:var(--green);margin-top:1.15rem;font-size:clamp(.96rem,1.75vw,1.13rem)}.intro{max-width:48ch;color:var(--muted);margin-top:.95rem;font-size:clamp(1rem,1.65vw,1.13rem)}.actions{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.5rem}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.56rem 1rem;border:1px solid var(--green);border-radius:.55rem;text-decoration:none;line-height:1.3;font-weight:740;font-size:.94rem;gap:.45rem}.primary{background:var(--green);color:var(--white)}.primary:hover{background:#143024}.outline:hover{background:#e5e9d9}
-figure{margin:0}.photo{border-radius:1.2rem 1.2rem 4.5rem 1.2rem;overflow:hidden;background:#ced9b9;isolation:isolate}.photo img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}.caption{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.7rem;font-size:.75rem;color:var(--muted)}.caption span:first-child{font-weight:700}.strip{display:flex;flex-wrap:wrap;gap:.45rem;padding-block:1rem 1.2rem;border-top:1px solid var(--rule)}.tag{background:#eaecdf;border:1px solid #dfe4d5;border-radius:3rem;padding:.25rem .62rem;color:#2c4537;font-size:.77rem;font-weight:660}
-section.band{padding-block:clamp(2.9rem,6vw,5rem);border-top:1px solid var(--rule)}.white{background:var(--white)}h2{font:400 clamp(2.05rem,4.6vw,3.55rem)/1.025 var(--serif);letter-spacing:-.041em}.section-note{color:var(--muted);max-width:56ch;margin-top:.7rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:1.75rem}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:var(--white);border:1px solid var(--rule);border-radius:.8rem;padding:clamp(1.1rem,2.4vw,1.65rem);min-width:0}.white .card{background:var(--paper)}.card .num{display:block;color:var(--green);font-size:.76rem;font-weight:750;letter-spacing:.08em;margin-bottom:.85rem}.card h3{font-size:1.27rem;letter-spacing:-.025em}.card p{margin-top:.65rem;color:var(--muted)}.card a,.links a{display:inline-block;margin-top:.7rem;font-weight:720;text-underline-offset:.18em;color:var(--green)}
-.track{display:grid;grid-template-columns:1fr 1.5fr;gap:2rem}.job{padding:1rem 0;border-bottom:1px solid var(--rule)}.job:first-child{padding-top:0}.job:first-child p{margin-top:.6rem}.job .date{font-size:.79rem;color:var(--muted);font-weight:700;margin-bottom:.35rem}.job h3{font-size:1.17rem}.job p{margin-top:.4rem;color:var(--muted)}.contact{background:#1d3a2c;color:#fffefa;padding-block:clamp(2.8rem,6vw,5rem)}.contact .eyebrow{color:var(--accent)}.contact p{margin-top:.85rem;max-width:57ch;color:#e0e7da}.contact .eyebrow{margin-top:0}.contact .btn{color:#fffefa;border-color:#adc3b2}.contact .btn:hover{background:#2a503e}.contact .primary{background:var(--accent);color:#1b3023;border-color:var(--accent)}.contact .primary:hover{background:#eef8d4}.contact a:focus-visible{outline-color:#fffefa}
-footer{font-size:.82rem;color:var(--muted);padding:1rem 0}.end{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}.end a{text-underline-offset:.2em}
-@media(max-width:760px){.hero{grid-template-columns:1fr 1fr;gap:1.5rem}.grid:not(.projects){grid-template-columns:1fr}.track{grid-template-columns:1fr;gap:1.25rem}}@media(max-width:590px){:root{--shell:calc(100% - 2rem)}.hero,.projects{grid-template-columns:1fr}.hero{gap:1.6rem}.photo{max-width:420px;border-radius:.9rem .9rem 2.9rem .9rem}.caption{max-width:420px}.bar{gap:.55rem}.nav{font-size:.82rem}.hero h1{font-size:clamp(2.6rem,12vw,4rem)}}@media(max-width:350px){.caption{flex-wrap:wrap}.btn{width:100%}}
+:root{color-scheme:dark;--bg:#080e18;--surface:#0e1929;--surface2:#101f32;--line:#23354e;--text:#edf4ff;--muted:#aabbd0;--cyan:#67eadc;--blue:#a1bfff;--green:#9de5aa;--mono:ui-monospace,'Cascadia Code','SFMono-Regular',Consolas,monospace;--shell:min(1200px,calc(100% - 3rem))}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,-apple-system,'Segoe UI',sans-serif}p,h1,h2,h3,figure{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.035em}a{color:var(--cyan)}button{color:inherit;font:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}.wrap{width:var(--shell);margin:auto}.skip{position:absolute;top:-5rem;left:1rem;z-index:10;padding:.5rem 1rem;background:var(--bg)}.skip:focus{top:1rem}
+header{border-bottom:1px solid var(--line);background:#080e18}.nav-wrap{min-height:69px;display:flex;align-items:center;justify-content:space-between;gap:.65rem 1.3rem;flex-wrap:wrap;padding:.7rem 0}.brand{display:flex;align-items:center;gap:.6rem;color:var(--text);font-weight:760;text-decoration:none}.sig{display:grid;place-items:center;width:2.3rem;height:2.3rem;color:var(--cyan);background:#102939;border:1px solid #285667;border-radius:.52rem;font:700 .82rem var(--mono)}nav{display:flex;flex-wrap:wrap;gap:.45rem 1.2rem}nav a{font:600 .8rem var(--mono);text-decoration:none;color:var(--muted);padding:.25rem 0}nav a:hover{color:var(--cyan)}
+.hero-bg{position:relative;background:radial-gradient(ellipse at 75% 0%,#182e50 0%,transparent 60%),linear-gradient(0deg,transparent 96%,#5682aa24 96%),linear-gradient(90deg,transparent 96%,#5682aa24 96%);background-size:auto,32px 32px,32px 32px;border-bottom:1px solid var(--line)}.hero{display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);align-items:center;gap:clamp(1.35rem,4vw,4rem);padding-block:clamp(2.1rem,6vw,5.3rem)}.identity{display:flex;align-items:center;gap:.8rem;margin-bottom:1.4rem}.identity img{width:61px;height:61px;object-fit:cover;border-radius:.8rem;border:1px solid #5a7788}.identity strong{display:block;line-height:1.25;font-size:1rem}.identity span{display:block;font:500 .69rem var(--mono);color:var(--muted);margin-top:.32rem}.eyebrow{font:700 .74rem/1.4 var(--mono);letter-spacing:.105em;text-transform:uppercase;color:var(--cyan)}h1{font-size:clamp(2.55rem,6.1vw,5.15rem);letter-spacing:-.075em;margin:.62rem 0 .9rem;max-width:13ch;text-wrap:balance}.ink{color:var(--cyan)}.lead,.muted{color:var(--muted)}.lead{font-size:clamp(1rem,1.45vw,1.15rem);max-width:48ch}.actions,.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.3rem}.btn{display:inline-flex;align-items:center;min-height:44px;padding:.48rem .83rem;border:1px solid #41627d;border-radius:.5rem;color:var(--text);font-weight:740;text-decoration:none;font-size:.9rem;gap:.45rem}.btn:hover{background:#203751}.btn.primary{color:#07161d;background:var(--cyan);border-color:var(--cyan)}.btn.primary:hover{background:#9af9e9}.chip{display:block;padding:.22rem .51rem;border:1px solid var(--line);border-radius:.4rem;color:var(--blue);font:600 .69rem/1.3 var(--mono);background:#0f1c2c}
+.console{border:1px solid #344a68;border-radius:1rem;background:#0b1523;box-shadow:0 17px 60px #0007;min-width:0;overflow:hidden}.console-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem .8rem;flex-wrap:wrap;padding:.7rem .9rem;border-bottom:1px solid var(--line);background:#111e30;font:600 .73rem var(--mono)}.dots{color:#9aafc9;letter-spacing:.2rem}.demo-label{color:var(--cyan)}.console-body{padding:.9rem}.demo-intro{font-size:.82rem;color:var(--muted);margin-bottom:.7rem}.queries{display:flex;gap:.38rem;flex-wrap:wrap}.queries button{border:1px solid #3a536c;background:transparent;color:var(--muted);border-radius:.4rem;padding:.32rem .55rem;min-height:39px;cursor:pointer;font:650 .73rem var(--mono)}.queries button[aria-pressed=true]{background:#123638;border-color:#4ab6ab;color:var(--cyan)}.queries button:hover{color:var(--text)}.code{margin:.65rem 0;padding:.67rem .72rem;color:#bfdbff;background:#080f1b;border:1px solid var(--line);border-radius:.42rem;white-space:pre-wrap;overflow-wrap:anywhere;font:500 .72rem/1.45 var(--mono);min-height:6.7rem}.code code{font:inherit}
+.results{display:grid;gap:.42rem;padding:0;margin:.65rem 0;list-style:none}.results li{display:grid;grid-template-columns:minmax(5.25rem,.85fr) minmax(0,1.8fr) minmax(2.7rem,.45fr);gap:.35rem;align-items:center;font:600 .72rem var(--mono)}.rail{height:.43rem;background:#26374e;border-radius:2rem;overflow:hidden}.fill{display:block;height:100%;width:var(--pct);border-radius:inherit;background:linear-gradient(90deg,#477bfb,var(--cyan))}.number{text-align:right;color:var(--text)}.summary{border-top:1px solid var(--line);padding-top:.55rem;min-height:2rem;color:var(--muted);font:.72rem/1.55 var(--mono)}
+.band{padding-block:clamp(2.7rem,6vw,5rem);border-bottom:1px solid var(--line)}.band.alt{background:#0b1422}h2{font-size:clamp(2rem,4vw,3.55rem);margin-top:.42rem}.intro{max-width:62ch;color:var(--muted);margin-top:.7rem}.flow,.grid,.timeline{margin-top:1.55rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.timeline{grid-template-columns:repeat(3,minmax(0,1fr))}.card{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:clamp(.95rem,2.1vw,1.45rem);position:relative}.card .kicker{display:block;color:var(--cyan);font:650 .72rem/1.35 var(--mono);margin-bottom:.65rem}.card h3{font-size:1.23rem;color:var(--text)}.card p{font-size:.92rem;color:var(--muted);margin-top:.5rem}.card a{display:inline-block;color:var(--cyan);margin-top:.7rem;font-weight:680;font-size:.88rem;text-underline-offset:.18em}.case{border-top:2px solid #3b7693}.stack{display:block;margin-top:.62rem;color:var(--blue);font:600 .72rem/1.4 var(--mono)}.contact{background:radial-gradient(ellipse at 5% 100%,#122740,transparent 65%),var(--surface)}footer{font:.72rem/1.55 var(--mono);color:var(--muted);padding:1rem 0}.foot{display:flex;gap:.5rem 1rem;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:850px){.hero{grid-template-columns:1fr 1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.timeline{grid-template-columns:1fr}}@media(max-width:690px){:root{--shell:calc(100% - 2rem)}.hero,.grid{grid-template-columns:1fr}.hero{gap:1.45rem}.identity{margin-bottom:1rem}.hero h1{font-size:clamp(2.6rem,11vw,4.25rem)}nav{gap:.35rem .8rem}}@media(max-width:375px){.flow{grid-template-columns:1fr}.console-body{padding:.65rem}.results li{grid-template-columns:5rem minmax(0,1fr) 2.7rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body id="inicio">
-<a class="skip" href="#principal">Saltar al contenido</a>
-<header><div class="wrap bar"><a class="brand" href="#inicio"><span class="mark" aria-hidden="true">JFH</span>Juan Francisco Herrera</a><nav class="nav" aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></nav></div></header>
+<a href="#principal" class="skip">Saltar al contenido</a>
+<header><div class="wrap nav-wrap"><a class="brand" href="#inicio"><span class="sig" aria-hidden="true">&lt;/&gt;</span>Juan Francisco Herrera</a><nav aria-label="Navegación principal"><a href="#laboratorio">Demo SQL</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Trayectoria</a><a href="#contacto">Contacto</a></nav></div></header>
 <main id="principal">
-<div class="wrap">
-<section class="hero" aria-labelledby="nombre"><div><p class="eyebrow dot">Curicó, Región del Maule · Chile</p><h1 id="nombre">Juan Francisco Herrera</h1><p class="role">Ingeniero informático · Datos, BI y software</p><p class="intro">Ayudo a equipos y pymes a ordenar sus datos, reemplazar reportes manuales y construir sistemas que les sirvan en el trabajo diario.</p><div class="actions"><a class="btn primary" href="assets/CV_Juan_Francisco_Herrera.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a><a class="btn outline" href="#contacto">Contactarme</a></div></div>
-<figure><div class="photo"><img src="assets/juan-francisco-herrera-retrato.webp" alt="Retrato de Juan Francisco Herrera al aire libre" width="900" height="900" fetchpriority="high"></div><figcaption class="caption"><span>Juan Francisco Herrera</span><span>Disponible para colaborar</span></figcaption></figure></section>
-<div class="strip" aria-label="Herramientas principales"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Apache Airflow</span><span class="tag">Looker Studio</span><span class="tag">React</span></div>
+<div class="hero-bg"><div class="wrap hero">
+<div>
+<div class="identity"><img src="assets/juan-francisco-herrera-retrato.webp" width="61" height="61" alt="Retrato de Juan Francisco Herrera" fetchpriority="high"><div><strong>Juan Francisco Herrera</strong><span>Ingeniero informático · Curicó, Chile</span></div></div>
+<p class="eyebrow">Ingeniería de datos / BI / Software</p>
+<h1>Del pipeline al <span class="ink">dashboard.</span></h1>
+<p class="lead">Integro datos con Python, SQL y Airflow. Construyo tableros en Power BI y desarrollo sistemas web para operaciones que ya no caben en una planilla.</p>
+<div class="actions"><a class="btn primary" href="assets/CV_Juan_Francisco_Herrera.pdf" download>Descargar CV ↓</a><a class="btn" href="#contacto">Contactarme</a></div>
+<div class="chips" aria-label="Tecnologías"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Airflow</span><span class="chip">Power BI</span><span class="chip">React</span><span class="chip">PostgreSQL</span></div>
 </div>
-<section class="band white" id="servicios"><div class="wrap"><p class="eyebrow">Servicios</p><h2>Cómo puedo ayudar</h2><p class="section-note">Puedo integrarme a un equipo o trabajar por proyecto, desde la primera reunión hasta la puesta en marcha.</p><div class="grid">
-<article class="card"><span class="num">01 / Inteligencia de negocios</span><h3>Reportes y control de gestión</h3><p>Tableros en Power BI y Looker Studio para seguir indicadores de producción, ventas e inventario sin preparar el mismo informe a mano cada semana.</p></article>
-<article class="card"><span class="num">02 / Ingeniería de datos</span><h3>Integración y automatización</h3><p>Conecto planillas, bases de datos y APIs con Python, SQL y Airflow. Automatizo cargas y alertas para detectar fallos a tiempo.</p></article>
-<article class="card"><span class="num">03 / Desarrollo</span><h3>Sistemas web a medida</h3><p>Aplicaciones para inventario, cotizaciones y procesos internos, además de sitios corporativos y catálogos digitales.</p></article>
+<section class="console" id="laboratorio" aria-label="Laboratorio interactivo de SQL">
+<div class="console-head"><span><span class="dots" aria-hidden="true">●●●</span> operaciones.sql</span><span class="demo-label">DEMO · DATOS SIMULADOS</span></div>
+<div class="console-body">
+<p class="demo-intro">Cambia de consulta para ver cómo se transforma el mismo conjunto de datos.</p>
+<div class="queries" role="group" aria-label="Seleccionar consulta"><button type="button" data-query="pedidos" aria-pressed="true">Pedidos</button><button type="button" data-query="despacho" aria-pressed="false">Despacho %</button><button type="button" data-query="incidencias" aria-pressed="false">Incidencias</button></div>
+<pre class="code"><code id="sql">SELECT area, SUM(pedidos) AS total
+FROM operaciones
+GROUP BY area
+ORDER BY total DESC;</code></pre>
+<ul class="results" id="results" aria-label="Pedidos por área">
+<li><span>Packing</span><span class="rail" aria-hidden="true"><span class="fill" style="--pct:100%"></span></span><strong class="number">252</strong></li>
+<li><span>Bodega</span><span class="rail" aria-hidden="true"><span class="fill" style="--pct:75.4%"></span></span><strong class="number">190</strong></li>
+<li><span>Despacho</span><span class="rail" aria-hidden="true"><span class="fill" style="--pct:68.7%"></span></span><strong class="number">173</strong></li>
+</ul>
+<p class="summary" id="summary" role="status">615 pedidos · 3 áreas · 9 registros de ejemplo</p>
+<noscript><p class="demo-intro">Activa JavaScript para cambiar de consulta.</p></noscript>
+</div></section>
+</div></div>
+<section class="band" id="servicios"><div class="wrap"><p class="eyebrow">01 / Cómo trabajo</p><h2>De la fuente al indicador</h2><p class="intro">Diseño flujos que se pueden monitorear y mantener, desde la integración inicial hasta el reporte o el sistema que usa el equipo.</p>
+<div class="flow">
+<article class="card"><span class="kicker">01 · Capturar</span><h3>Integración</h3><p>Conectar planillas, bases de datos y APIs en un solo flujo.</p><span class="stack">Python · APIs REST · SQL</span></article>
+<article class="card"><span class="kicker">02 · Preparar</span><h3>Calidad de datos</h3><p>Validar registros, estandarizar formatos y automatizar cargas.</p><span class="stack">ETL/ELT · Airflow · PostgreSQL</span></article>
+<article class="card"><span class="kicker">03 · Medir</span><h3>BI operativo</h3><p>Definir métricas y armar tableros para producción, ventas o inventario.</p><span class="stack">Power BI · DAX · Looker Studio</span></article>
+<article class="card"><span class="kicker">04 · Operar</span><h3>Software a medida</h3><p>Construir aplicaciones para cotizaciones, inventario y flujos internos.</p><span class="stack">React · Flask · Fastify</span></article>
 </div></div></section>
-<section class="band" id="proyectos"><div class="wrap"><p class="eyebrow">Portafolio</p><h2>Proyectos destacados</h2><div class="grid projects">
-<article class="card"><span class="num">Producto propio · Catálogos</span><h3>Catálogo360</h3><p>Catálogo autoadministrable para publicar productos, importarlos desde Excel y recibir consultas por WhatsApp.</p><a href="https://catalogo360.com/c/negocio-demo">Ver la demo de Catálogo360 ↗</a></article>
-<article class="card"><span class="num">Producto propio · Organización</span><h3>AIPacto</h3><p>Aplicación de coparentalidad para organizar visitas, gastos y documentos en un registro ordenado.</p><a href="https://aipacto.cl/">Conocer AIPacto ↗</a></article>
-<article class="card"><span class="num">Datos · Automatización</span><h3>Monitoreo de Power BI</h3><p>Flujos con Airflow y la API de Power BI para revisar actualizaciones programadas, seguir el historial y notificar incidencias.</p><a href="https://lookerstudio.google.com/reporting/c1375023-297b-4f19-8d13-19332ced8362">Ver una demo aparte en Looker Studio ↗</a></article>
-<article class="card"><span class="num">Software · Gestión interna</span><h3>LabelManager</h3><p>Aplicación multicliente en React, Flask y SQL Server para consultar y editar etiquetas en lote respetando las reglas de cada cliente.</p></article>
+<section class="band alt" id="proyectos"><div class="wrap"><p class="eyebrow">02 / Casos y productos</p><h2>Qué he construido</h2>
+<div class="grid">
+<article class="card case"><span class="kicker">Data Engineering / Observabilidad</span><h3>Monitoreo de Power BI</h3><p>Orquestación de actualizaciones, consulta del historial y alertas de fallas con Airflow y la API de Power BI.</p><span class="stack">Airflow · Python · Power BI REST API</span></article>
+<article class="card case"><span class="kicker">Full Stack / Aplicación multicliente</span><h3>LabelManager</h3><p>Edición individual y masiva de etiquetas con reglas por cliente, filtros y conexión a bases de datos.</p><span class="stack">React · Flask · SQLAlchemy · SQL Server</span></article>
+<article class="card case"><span class="kicker">Producto / SaaS</span><h3>Catálogo360</h3><p>Catálogo digital autoadministrable con importación desde Excel y consultas de productos por WhatsApp.</p><span class="stack">React · Fastify · PostgreSQL</span><a href="https://catalogo360.com/c/negocio-demo">Probar Catálogo360 ↗</a></article>
+<article class="card case"><span class="kicker">Producto / Aplicación web</span><h3>AIPacto</h3><p>Herramienta de organización para coparentalidad: visitas, gastos y documentos en un solo registro.</p><span class="stack">TypeScript · React · Fastify · PostgreSQL</span><a href="https://aipacto.cl/">Ver AIPacto ↗</a></article>
+</div>
+<div class="actions"><a class="btn" href="https://lookerstudio.google.com/reporting/c1375023-297b-4f19-8d13-19332ced8362">Ver demo de Looker Studio ↗</a><a class="btn" href="https://github.com/jfranciscoh" rel="me">Ver GitHub ↗</a></div>
+</div></section>
+<section class="band" id="experiencia"><div class="wrap"><p class="eyebrow">03 / Trayectoria</p><h2>Experiencia profesional</h2><p class="intro">Más de ocho años en tecnología, datos y liderazgo de equipos. Formación en Ingeniería Informática y Analista Programador en Santo Tomás, Curicó.</p>
+<div class="timeline">
+<article class="card"><span class="kicker">Hasta noviembre de 2026</span><h3>ZYGHT</h3><p>Ingeniería de datos y automatización: ETL, calidad de datos y tableros en Power BI.</p></article>
+<article class="card"><span class="kicker">Desarrollo de software</span><h3>Daia Systems</h3><p>Aplicaciones web, integraciones y reportes para sistemas de gestión.</p></article>
+<article class="card"><span class="kicker">Liderazgo de soporte</span><h3>Haulmer</h3><p>Coordinación de equipos de soporte y automatización de métricas de atención.</p></article>
 </div></div></section>
-<section class="band white" id="experiencia"><div class="wrap track"><div><p class="eyebrow">Trayectoria</p><h2>Experiencia profesional</h2><p class="section-note">Más de ocho años de trayectoria en tecnología, datos y liderazgo de equipos. Formación en Ingeniería Informática y Analista Programador en Santo Tomás, Curicó.</p></div><div>
-<article class="job"><div class="date">Hasta noviembre de 2026</div><h3>Ingeniería de datos y automatización · ZYGHT</h3><p>Integración de fuentes, procesos ETL, control de calidad y tableros en Power BI.</p></article>
-<article class="job"><div class="date">Experiencia anterior</div><h3>Desarrollo de software · Daia Systems</h3><p>Aplicaciones web, integraciones y reportes para sistemas de gestión.</p></article>
-<article class="job"><div class="date">Experiencia anterior</div><h3>Liderazgo de soporte · Haulmer</h3><p>Coordinación del equipo de soporte y automatización de métricas de atención.</p></article>
-</div></div></section>
-<section class="contact" id="contacto"><div class="wrap"><p class="eyebrow">Contacto</p><h2>Conversemos</h2><p>Si buscas a alguien para tu equipo o tienes un proceso que quieras mejorar, escríbeme y conversemos sobre lo que necesitas.</p><div class="actions"><a class="btn primary" href="mailto:juanfranciscoh@hotmail.cl">Escríbeme por correo</a><a class="btn" rel="me" href="https://cl.linkedin.com/in/jfherreras">LinkedIn ↗</a><a class="btn" rel="me" href="https://github.com/jfranciscoh">GitHub ↗</a><a class="btn" href="assets/CV_Juan_Francisco_Herrera.pdf" download>Descargar CV ↓</a></div></div></section>
+<section class="band contact" id="contacto"><div class="wrap"><p class="eyebrow">04 / Contacto</p><h2>Hablemos de tu próximo proyecto</h2><p class="intro">Disponible para integrarme a un equipo o colaborar en un proyecto de datos, automatización o software.</p><div class="actions"><a class="btn primary" href="mailto:juanfranciscoh@hotmail.cl">Escríbeme por correo</a><a class="btn" href="https://cl.linkedin.com/in/jfherreras" rel="me">LinkedIn ↗</a><a class="btn" href="https://github.com/jfranciscoh" rel="me">GitHub ↗</a><a class="btn" href="assets/CV_Juan_Francisco_Herrera.pdf" download>Descargar CV ↓</a></div></div></section>
 </main>
-<footer><div class="wrap end"><span>Juan Francisco Herrera · Curicó, Chile</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+<footer><div class="wrap foot"><span>Juan Francisco Herrera · Curicó, Chile</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+<script>
+(() => {
+  'use strict';
+  // Datos sintéticos. Cada fila representa el agregado diario de una misma área.
+  const data = [
+    ['Packing',80,74,5],['Packing',90,83,4],['Packing',82,78,3],
+    ['Bodega',56,53,3],['Bodega',64,62,2],['Bodega',70,68,1],
+    ['Despacho',55,51,2],['Despacho',60,59,1],['Despacho',58,56,1]
+  ];
+  const views = {
+    pedidos: {label:'Pedidos',alias:'total',expr:'SUM(pedidos)',metric:x=>x[0]},
+    despacho: {label:'Despacho',alias:'tasa_pct',expr:'ROUND(100.0 * SUM(despachados) /\n       NULLIF(SUM(pedidos), 0), 1)',metric:x=>Math.round(1000*x[1]/x[0])/10,pct:true},
+    incidencias: {label:'Incidencias',alias:'total',expr:'SUM(incidencias)',metric:x=>x[2]}
+  };
+  const grouped = new Map();
+  for (const [name,...values] of data) {
+    const previous = grouped.get(name) || [0,0,0];
+    grouped.set(name,previous.map((value,i)=>value+values[i]));
+  }
+  const total = data.reduce((a,r)=>a.map((x,i)=>x+r[i+1]),[0,0,0]);
+  const number = new Intl.NumberFormat('es-CL',{maximumFractionDigits:1});
+  const buttons = [...document.querySelectorAll('[data-query]')];
+  const sql = document.getElementById('sql');
+  const list = document.getElementById('results');
+  const summary = document.getElementById('summary');
+  function render(key) {
+    const view = views[key];
+    const rows = [...grouped].map(([name,values])=>[name,view.metric(values)]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'es'));
+    const scale = view.pct ? 100 : Math.max(1,...rows.map(row=>row[1]));
+    sql.textContent = 'SELECT area, '+view.expr+' AS '+view.alias+'\nFROM operaciones\nGROUP BY area\nORDER BY '+view.alias+' DESC, area;';
+    const format = v=>number.format(v)+(view.pct?' %':'');
+    list.setAttribute('aria-label',view.label+' por área');
+    const elements = rows.map(([name,value])=>{
+      const row = document.createElement('li');
+      const title = document.createElement('span');
+      title.textContent = name;
+      const rail = document.createElement('span');
+      rail.className = 'rail';
+      rail.setAttribute('aria-hidden','true');
+      const fill = document.createElement('span');
+      fill.className = 'fill';
+      fill.style.setProperty('--pct',100*value/scale+'%');
+      rail.append(fill);
+      const amount = document.createElement('strong');
+      amount.className = 'number';
+      amount.textContent = format(value);
+      row.append(title,rail,amount);
+      return row;
+    });
+    list.replaceChildren(...elements);
+    summary.textContent = format(view.metric(total))+' '+(view.pct?'despachado':view.label.toLowerCase())+' · '+rows.length+' áreas · '+data.length+' registros de ejemplo';
+    for (const button of buttons) button.setAttribute('aria-pressed',String(button.dataset.query===key));
+  }
+  for (const button of buttons) button.addEventListener('click',()=>render(button.dataset.query));
+  render('pedidos');
+})();
+</script>
 </body>
 </html>
